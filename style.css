@@ -1,0 +1,30 @@
+h1{
+    color: aliceblue;
+    background-color: rgb(47, 29, 5);
+    width: 500px;
+    margin: auto;
+    text-align: center;
+    height: 50px;
+}
+body{
+    background-color: rgb(6, 65, 45);
+}
+.div1{
+    border: 5px solid red;
+    background-color: black;
+width: 500px;
+margin:auto  ;
+margin: 85px;
+margin-left: 500px;
+}
+.div2{
+    background-color: aquamarine;
+   color: black;
+   margin: 15px;
+   font-size: 14px;
+}
+.div3{
+    background-color: aquamarine;
+margin: 15px;
+font-size: 14px;
+}
